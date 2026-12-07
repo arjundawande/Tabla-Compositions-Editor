@@ -47,7 +47,7 @@ Many tabla disciples face frustration when trying to compose on digital devices 
 - **Symbols** - Symbols for the Sam (सम), Khaali (खाली), and other symbols are currently not available in the Editor but I may add them later on to help make the compositions more informative from the point of view of the Taals used.
 
 ## 📩 Suggestions and Questions
-- Feel free to write any suggestions,reviews or questions regarding this project at `[Reviews or Suggestions](https://arjundawande.github.io/review.html)`
+- Feel free to write any suggestions,reviews or questions regarding this project at [Reviews or Suggestions](https://arjundawande.github.io/review.html)
 
 ## ✨ Credits & Attributions
 
