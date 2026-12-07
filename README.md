@@ -44,10 +44,10 @@ Many tabla disciples face frustration when trying to compose on digital devices 
 
 - **Edit Functionality** - Currently in development to allow editing of your compositions. Till then you can click on any saved composition and it will be displayed on the input fields so you can edit it and save it as a new composition. Note that the old (original) composition will not be deleted and the new one will be added as a completely different composition.
 
-- **Symbols** - Symbols for the Sam (सम), Khali (खाली), and other symbols are currently not available in the Editor but I may add them later on to help make the compositions more informative from the point of view of the Taals used.
+- **Symbols** - Symbols for the Sam (सम), Khaali (खाली), and other symbols are currently not available in the Editor but I may add them later on to help make the compositions more informative from the point of view of the Taals used.
 
 ## 📩 Suggestions and Questions
-- Feel free to contact me for any suggestions or questions regarding this project. [![Email Tabla Compositions Editor](https://img.shields.io/badge/Email-Tabla_Compositions_Editor-blue?logo=mail)](mailto:a.dawande%2BTablaCompositionsEditor@protonmail.com?subject=Tabla%20Compositions%20Editor)
+- Feel free to write any suggestions,reviews or questions regarding this project at [Reviews or Suggestions](https://arjundawande.github.io/review.html)
 
 ## ✨ Credits & Attributions
 
